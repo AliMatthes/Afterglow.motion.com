@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en" data-palette="ember" data-motion="launch">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f5f0e7" />
+    <meta name="description" content="Custom anime motion portraits for streamers, musicians, and creators. Your character, your colors, your main-character moment." />
+    <meta property="og:title" content="Afterglow Motion Club — become the opening scene" />
+    <meta property="og:description" content="One-of-one anime loops and creator kits, made around your character." />
+    <title>Afterglow Motion Club — Make your entrance</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="config.js"></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="announcement"><span class="announcement-star">✳</span> A tiny studio for very big entrances <span class="announcement-star">✳</span> Made for your next era</div>
+    <header class="site-header">
+      <a class="wordmark" href="#top" aria-label="Afterglow Motion Club home">
+        <span class="mark" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span>AFTERGLOW<span class="wordmark-dot">.</span><small>MOTION CLUB</small></span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#how">The process</a>
+        <a href="#menu">Motion menu</a>
+        <a href="#faq">Good to know</a>
+      </nav>
+      <a class="header-cta" href="#make">Make your entrance <span aria-hidden="true">↗</span></a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-line"></span> CUSTOM ANIME MOTION FOR CREATORS</div>
+          <h1>Your character.<br />Their <em>main-character</em><br class="wide-only" /> moment.</h1>
+          <p class="hero-intro">A little fire goes a long way. Turn your OC, stage persona, or brand mascot into a motion loop that looks like the opening scene.</p>
+          <div class="hero-actions">
+            <a class="button button-dark" href="#make">Build your loop <span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="#how">Wait, how does it work? <span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="proof-strip">
+            <div class="proof-avatars" aria-hidden="true"><span>✦</span><span>炎</span><span>✳</span></div>
+            <p><strong>Made around your character</strong><br /><span>Not another template with the name swapped.</span></p>
+          </div>
+          <span class="scribble scribble-one" aria-hidden="true">for the plot ↓</span>
+        </div>
+        <div class="hero-visual" aria-label="Animated illustration of a dancer launching through a ring of fire">
+          <div class="art-topline"><span>FIG. 001 / THE IGNITION</span><span class="live-dot">● IN MOTION</span></div>
+          <div class="art-orbit orbit-a"></div><div class="art-orbit orbit-b"></div>
+          <svg class="dancer-art" viewBox="0 0 700 790" role="img" aria-labelledby="art-title art-desc">
+            <title id="art-title">The Ignition</title><desc id="art-desc">A stylized dancer rises from a low crouch, surrounded by flames and sparks.</desc>
+            <defs>
+              <linearGradient id="fireFlow" x1="0" y1="1" x2=".9" y2="0"><stop offset="0" stop-color="var(--fire-red)"/><stop offset=".55" stop-color="var(--fire-orange)"/><stop offset="1" stop-color="var(--fire-gold)"/></linearGradient>
+              <radialGradient id="fireHalo"><stop stop-color="var(--fire-orange)" stop-opacity=".48"/><stop offset="1" stop-color="var(--fire-orange)" stop-opacity="0"/></radialGradient>
+              <filter id="softGlow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="12" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+              <filter id="bigBlur" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="25"/></filter>
+            </defs>
+            <ellipse class="halo-pulse" cx="365" cy="420" rx="280" ry="330" fill="url(#fireHalo)"/>
+            <g class="back-flames" fill="url(#fireFlow)" filter="url(#softGlow)">
+              <path d="M158 648C84 544 175 481 133 388c112 66 79 152 127 191 31 25 34 57 17 89z" opacity=".76"/>
+              <path d="M524 656c91-103 16-178 74-269-124 55-100 148-151 181-32 21-42 53-30 88z" opacity=".8"/>
+              <path d="M244 653c-29-84 48-114 18-190 89 60 43 105 83 151l-26 44z" opacity=".92"/>
+              <path d="M431 654c39-85-37-122-4-193-94 58-56 108-97 153l24 48z" opacity=".8"/>
+            </g>
+            <g class="ribbons" fill="none" stroke-linecap="round" filter="url(#softGlow)">
+              <path d="M176 683C88 575 213 507 179 400 151 309 250 292 221 203" stroke="url(#fireFlow)" stroke-width="19"/>
+              <path d="M530 673c114-101-16-178 58-278 60-80-37-140 3-221" stroke="url(#fireFlow)" stroke-width="17"/>
+              <path d="M337 666c-75-102 55-160-11-253-56-77 21-145 5-230" stroke="var(--fire-gold)" stroke-width="6"/>
+            </g>
+            <g class="launch-lines" stroke="var(--fire-gold)" stroke-width="3" opacity=".62">
+              <path d="M82 356l116 47M61 400l129 40M621 320l-103 67M648 374l-120 54M92 508l102 14M613 489l-99 22"/>
+            </g>
+            <g class="person">
+              <!-- back leg and trailing shoe -->
+              <path d="M344 442c-55 40-78 95-130 139l-66 75c-12 14 2 31 24 31l107-16c22-4 35-15 42-32l95-106z" fill="#19151c" stroke="#0b0910" stroke-width="19" stroke-linejoin="round"/>
+              <path d="M228 626l57-1-6 38-115 18c-22 3-32-12-16-29z" fill="#653026" stroke="#0b0910" stroke-width="14"/>
+              <path d="M341 463l-95 143 34 15 121-133z" fill="#9c3d29"/>
+              <path d="M344 469l-80 130" fill="none" stroke="var(--fire-orange)" stroke-width="7" stroke-linecap="round"/>
+              <!-- front leg -->
+              <path d="M390 451c42 7 69 44 111 87l79 82c16 18 0 38-22 40l-74-4c-22-1-39-9-52-26l-101-108z" fill="#211821" stroke="#0b0910" stroke-width="20" stroke-linejoin="round"/>
+              <path d="M543 612l46-20 30 31c11 12 5 28-13 34l-82 4c-22 1-35-15-20-30z" fill="#592a28" stroke="#0b0910" stroke-width="14"/>
+              <path d="M406 469l81 77 94 79-33 24-101-72-91-67z" fill="#873426"/>
+              <path d="M454 526l92 82" fill="none" stroke="var(--fire-orange)" stroke-width="7" stroke-linecap="round"/>
+              <!-- torso -->
+              <path d="M324 347c20-40 88-53 123-22l48 67-47 111c-45 24-111 6-137-25l-15-69z" fill="#23191f" stroke="#0b0910" stroke-width="20" stroke-linejoin="round"/>
+              <path d="M327 366c35 19 76 27 126 9l26 30-37 70c-32 18-75 8-99-13z" fill="#8e3629"/>
+              <path d="M328 371l-7 89m120-83-28 94" fill="none" stroke="var(--fire-orange)" stroke-width="7" stroke-linecap="round"/>
+              <!-- leading arm -->
+              <path d="M427 360c47-27 88-63 129-104l42-48c13-15 34-1 26 18l-33 82c-6 16-15 27-31 38l-91 74z" fill="#21191f" stroke="#0b0910" stroke-width="19" stroke-linejoin="round"/>
+              <path d="M464 352l99-76 44-64" fill="none" stroke="#a84a31" stroke-width="28" stroke-linecap="round"/>
+              <path d="M511 317l99-83" fill="none" stroke="var(--fire-orange)" stroke-width="7" stroke-linecap="round"/>
+              <!-- counter arm -->
+              <path d="M331 370c-50-9-91-39-126-76l-42-53c-12-15-32-2-25 16l32 77c8 18 18 30 36 41l87 47z" fill="#21191f" stroke="#0b0910" stroke-width="19" stroke-linejoin="round"/>
+              <path d="M291 371l-95-70-45-55" fill="none" stroke="#8a382b" stroke-width="26" stroke-linecap="round"/>
+              <path d="M248 339l-92-79" fill="none" stroke="var(--fire-orange)" stroke-width="7" stroke-linecap="round"/>
+              <!-- neck and face -->
+              <path d="M343 259l-3 62c16 27 58 30 79 4l-2-75z" fill="#bd7154" stroke="#0b0910" stroke-width="13"/>
+              <path d="M314 204c1-51 39-80 81-75 47 5 71 42 61 93l-15 58c-6 23-27 42-50 40-34-2-57-31-65-57z" fill="#e6aa7e" stroke="#0b0910" stroke-width="15"/>
+              <path d="M307 222c-23-67 1-112 56-128 56-16 103 20 111 72l-29-8-25-31-5 52-24-33-18 40-21-29-15 58-21-11z" fill="#13121a" stroke="#08080d" stroke-width="17" stroke-linejoin="round"/>
+              <path d="M331 226q17-17 35-2m35-5q19-17 36-2" fill="none" stroke="#25161b" stroke-width="8" stroke-linecap="round"/>
+              <path d="M336 233q14-8 27 1m42-8q15-8 27 0" fill="none" stroke="#fff0cf" stroke-width="5" stroke-linecap="round"/>
+              <path d="M381 238l-8 21 13 4m-21 23q17 9 34-4" fill="none" stroke="#873c39" stroke-width="4" stroke-linecap="round"/>
+              <path d="M346 183l30-10m27-9 29 7" stroke="#f8cb9d" stroke-width="4" stroke-linecap="round" opacity=".75"/>
+            </g>
+            <g class="sparks" filter="url(#softGlow)" fill="var(--fire-gold)">
+              <circle cx="252" cy="199" r="4"/><circle cx="574" cy="375" r="5"/><circle cx="132" cy="542" r="4"/><circle cx="520" cy="133" r="4"/><circle cx="436" cy="245" r="3"/><circle cx="248" cy="309" r="3"/><circle cx="608" cy="539" r="3"/><circle cx="318" cy="128" r="3"/>
+            </g>
+          </svg>
+          <div class="art-caption"><strong>THE IGNITION</strong><span>custom motion study&nbsp; — &nbsp;no. 01</span></div>
+          <div class="art-sticker sticker-top"><span>YOUR<br />LORE.</span><b>✳</b></div>
+          <div class="art-sticker sticker-bottom"><span>LOOP IT<br />FOREVER</span><b>↗</b></div>
+          <div class="visual-index">01<span> / </span>03</div>
+        </div>
+        <div class="hero-foot"><span>SCROLL FOR THE GOOD STUFF</span><span class="hero-foot-line"></span><span>EST. FOR YOUR NEXT ERA</span></div>
+      </section>
+
+      <section class="ticker" aria-label="Studio specialties"><div class="ticker-track"><span>YOUR CHARACTER, IN MOTION</span><b>✳</b><span>BUILT FOR THE LOOP</span><b>✳</b><span>SMALL STUDIO. BIG FEELINGS.</span><b>✳</b><span>YOUR CHARACTER, IN MOTION</span><b>✳</b><span>BUILT FOR THE LOOP</span><b>✳</b><span>SMALL STUDIO. BIG FEELINGS.</span><b>✳</b></div></section>
+
+      <section class="manifesto section-pad" id="how">
+        <div class="section-label"><span>01 / THE IDEA</span><span>NOT ANOTHER TEMPLATE</span></div>
+        <div class="manifesto-grid">
+          <div><h2>You bring the<br />character.<br /><em>We bring the</em><br />entrance.</h2></div>
+          <div class="manifesto-aside"><div class="asterisk-mark" aria-hidden="true">✳</div><p>That OC you’ve been drawing for years? Your stream mascot? Your album alter ego? Let’s give them the frame they deserve.</p><p class="small-note">Every loop starts with your character, your palette, and the feeling you want people to remember.</p><a class="arrow-link" href="#make">Make a little magic <span>↗</span></a></div>
+        </div>
+        <div class="service-tags"><span>✳ ORIGINAL CHARACTER</span><span>✳ STREAM STARTING SOON</span><span>✳ ALBUM / SINGLE DROP</span><span>✳ CREATOR BRAND</span><span>✳ JUST BECAUSE</span></div>
+      </section>
+
+      <section class="how-it-works section-pad">
+        <div class="section-label"><span>02 / THE PROCESS</span><span>THREE LITTLE STEPS</span></div>
+        <div class="steps-grid">
+          <article class="step-card"><span class="step-no">01</span><div class="step-icon icon-doodle">✎</div><h3>Tell us the lore.</h3><p>Send your character, a mood, and the colors you can’t stop thinking about. A napkin sketch counts.</p><span class="step-foot">NO ART DEGREE REQUIRED</span></article>
+          <article class="step-card"><span class="step-no">02</span><div class="step-icon icon-bolt">↯</div><h3>We make it move.</h3><p>We build the scene around your vibe, then send a preview so the sparks land just right.</p><span class="step-foot">ONE ROUND OF POLISH INCLUDED</span></article>
+          <article class="step-card"><span class="step-no">03</span><div class="step-icon icon-play">▶</div><h3>Take the frame.</h3><p>Your finished loop arrives ready for your stream, socials, launch, or whatever comes next.</p><span class="step-foot">MP4 + GIF, READY TO POST</span></article>
+        </div>
+      </section>
+
+      <section class="menu-section section-pad" id="menu">
+        <div class="section-label"><span>03 / PICK YOUR POWER</span><span>THREE WAYS TO LIGHT IT UP</span></div>
+        <div class="menu-heading"><h2>The motion<br /><em>menu.</em></h2><p>Start small or go full opening-credits. Every option starts with your character—not a stock pose.</p></div>
+        <div class="pricing-grid">
+          <article class="price-card card-sketch" data-package="spark">
+            <div class="card-topline"><span>THE FIRST SPARK</span><span class="card-symbol">✳</span></div>
+            <h3>Flame Study</h3><p class="card-desc">A little movement. A lot of personality.</p>
+            <div class="price"><span>from</span> $49</div>
+            <ul><li>3-second animated portrait</li><li>One character, one color story</li><li>MP4 + looping GIF</li><li>Personal use</li></ul>
+            <button class="button button-outline select-package" type="button" data-package-select="spark">Start with a spark <span>↗</span></button>
+            <div class="price-foot">GOOD FOR AVATARS + SOCIALS</div>
+          </article>
+          <article class="price-card card-signature featured" data-package="signature">
+            <div class="popular-tag">THE FAN FAVORITE <span>✳</span></div>
+            <div class="card-topline"><span>THE MAIN EVENT</span><span class="card-symbol">✦</span></div>
+            <h3>Signature Loop</h3><p class="card-desc">The full entrance. Freeze-frame optional.</p>
+            <div class="price"><span>from</span> $189</div>
+            <ul><li>6-second custom motion loop</li><li>One character, drawn for you</li><li>MP4 + GIF in 2 formats</li><li>One round of polish</li><li>Personal use</li></ul>
+            <button class="button button-light select-package" type="button" data-package-select="signature">Make your entrance <span>↗</span></button>
+            <div class="price-foot">GOOD FOR STREAMS + MUSIC DROPS</div>
+          </article>
+          <article class="price-card card-drop" data-package="drop">
+            <div class="card-topline"><span>THE WHOLE ROLLOUT</span><span class="card-symbol">↗</span></div>
+            <h3>Creator Drop</h3><p class="card-desc">Make your launch feel like a launch.</p>
+            <div class="price"><span>from</span> $449</div>
+            <ul><li>8-second hero animation</li><li>Custom character + key art</li><li>Vertical, square &amp; widescreen</li><li>Commercial-use license</li><li>Two rounds of polish</li></ul>
+            <button class="button button-outline select-package" type="button" data-package-select="drop">Plan your drop <span>↗</span></button>
+            <div class="price-foot">GOOD FOR CAMPAIGNS + BRANDS</div>
+          </article>
+        </div>
+        <p class="price-note">Prices are starting points. Extra characters, rush delivery, and expanded usage can be quoted separately.</p>
+      </section>
+
+      <section class="builder-section section-pad" id="make">
+        <div class="builder-left">
+          <div class="section-label section-label-light"><span>04 / YOUR TURN</span><span>THE TINY STYLE MAKER</span></div>
+          <h2>Pick a little<br /> <em>chaos.</em></h2>
+          <p>Try a palette. Choose an entrance. This is the fun part.</p>
+          <div class="builder-controls">
+            <div class="control-group"><span class="control-title">YOUR COLOR STORY</span><div class="swatches" role="group" aria-label="Choose a color palette">
+              <button class="swatch is-active" type="button" data-palette-choice="ember" aria-label="Ember palette" aria-pressed="true"><span class="swatch-ember"></span>EMBER</button>
+              <button class="swatch" type="button" data-palette-choice="orchid" aria-label="Orchid palette" aria-pressed="false"><span class="swatch-orchid"></span>ORCHID</button>
+              <button class="swatch" type="button" data-palette-choice="acid" aria-label="Acid palette" aria-pressed="false"><span class="swatch-acid"></span>ACID</button>
+            </div></div>
+            <div class="control-group"><span class="control-title">YOUR ENTRANCE</span><div class="motion-options" role="group" aria-label="Choose a motion style">
+              <button class="motion-option is-active" data-motion-choice="launch" aria-pressed="true" type="button"><span>↟</span> THE LAUNCH</button>
+              <button class="motion-option" data-motion-choice="orbit" aria-pressed="false" type="button"><span>◉</span> THE ORBIT</button>
+            </div></div>
+            <label class="control-group package-select-label" for="package-select"><span class="control-title">YOUR STARTING POINT</span><select id="package-select" name="package"><option value="spark">Flame Study — from $49</option><option value="signature" selected>Signature Loop — from $189</option><option value="drop">Creator Drop — from $449</option></select></label>
+            <button class="button button-fire builder-submit" type="button" id="open-brief">Make this one mine <span>↗</span></button>
+            <span class="builder-microcopy">No pressure. Just a good starting point.</span>
+          </div>
+        </div>
+        <div class="builder-preview">
+          <div class="preview-frame">
+            <div class="preview-corner preview-corner-a">AFTERGLOW / STUDY 001</div><div class="preview-corner preview-corner-b">REPLAY ∞</div>
+            <div class="preview-orbit"></div><div class="preview-orbit preview-orbit-two"></div>
+            <div class="preview-sparks"><i>✦</i><i>✳</i><i>·</i><i>✦</i><i>✳</i><i>·</i></div>
+            <div class="preview-flame preview-flame-left"></div><div class="preview-flame preview-flame-right"></div>
+            <div class="preview-dancer">
+              <div class="dancer-hair"></div><div class="dancer-head"><span class="eye eye-a"></span><span class="eye eye-b"></span><span class="mouth"></span></div>
+              <div class="dancer-neck"></div><div class="dancer-body"><span></span></div>
+              <div class="dancer-arm arm-left"></div><div class="dancer-arm arm-right"></div>
+              <div class="dancer-leg leg-back"></div><div class="dancer-leg leg-front"></div>
+            </div>
+            <div class="shockwave shockwave-one"></div><div class="shockwave shockwave-two"></div>
+            <div class="preview-bottom"><span class="preview-title">THE IGNITION</span><span class="preview-time">00:06 / 24 FPS</span></div>
+          </div>
+          <span class="preview-caption">✳ &nbsp;THIS IS JUST THE FIRST FRAME.</span>
+        </div>
+      </section>
+
+      <section class="faq-section section-pad" id="faq">
+        <div class="section-label"><span>05 / THE FINE PRINT, BUT FRIENDLY</span><span>GOOD QUESTIONS</span></div>
+        <div class="faq-grid"><div><h2>Before the<br /><em>big entrance.</em></h2><p>We like clear expectations. You deserve to know what you’re getting before you get excited.</p></div>
+          <div class="faq-list">
+            <details><summary>Do I need finished character art? <span>+</span></summary><p>Nope. A sketch, a reference sheet, or a written description is enough to start. If your character is still a concept, we can shape the visual direction together.</p></details>
+            <details><summary>Can I use the animation commercially? <span>+</span></summary><p>Commercial use is included in Creator Drop. The other packages are for personal use; if you need broader rights, ask for a custom quote before ordering.</p></details>
+            <details><summary>What do I receive? <span>+</span></summary><p>A finished MP4 and looping GIF, sized for the placements in your package. The Creator Drop includes vertical, square, and widescreen versions.</p></details>
+            <details><summary>How long does it take? <span>+</span></summary><p>Timing depends on the brief and current studio queue. We’ll confirm a delivery estimate before work begins.</p></details>
+            <details><summary>Can you animate my exact character? <span>+</span></summary><p>Yes. The point is to keep the details that make them yours. Include your references and call out anything that must stay consistent.</p></details>
+          </div>
+        </div>
+      </section>
+
+      <section class="final-cta section-pad">
+        <div class="final-spark" aria-hidden="true">✳</div>
+        <span class="final-label">THE STAGE IS YOURS</span>
+        <h2>Ready for your<br /><em>opening scene?</em></h2>
+        <a class="button button-dark" href="#make">Start with a spark <span>↗</span></a>
+        <p>Bring the character. We’ll bring the fire.</p>
+      </section>
+    </main>
+
+    <footer class="site-footer"><a class="wordmark footer-wordmark" href="#top"><span class="mark" aria-hidden="true"><span></span><span></span><span></span></span><span>AFTERGLOW<span class="wordmark-dot">.</span><small>MOTION CLUB</small></span></a><span class="footer-note">MADE WITH FEELING, ONE FRAME AT A TIME.</span><span class="footer-copy">© <span id="year"></span> AFTERGLOW MOTION CLUB</span><a class="back-top" href="#top">BACK TO TOP ↑</a></footer>
+
+    <div class="brief-modal" id="brief-modal" role="dialog" aria-modal="true" aria-labelledby="brief-title" hidden>
+      <div class="modal-backdrop" data-close-modal></div>
+      <div class="modal-card">
+        <button class="modal-close" type="button" aria-label="Close brief form" data-close-modal>×</button>
+        <span class="modal-kicker">LET’S GET THE SPARKS FLYING</span><h2 id="brief-title">Tell us a little<br /><em>about your idea.</em></h2>
+        <p class="modal-summary" id="modal-summary">Signature Loop · Ember · The Launch</p>
+        <form id="brief-form">
+          <label>Your name<input name="name" autocomplete="name" required placeholder="What should we call you?" /></label>
+          <label>Your email<input name="email" type="email" autocomplete="email" required placeholder="you@somewhere.cool" /></label>
+          <label>The character / vibe<textarea name="idea" rows="3" placeholder="A little lore, a mood, or a link to your character..."></textarea></label>
+          <button class="button button-dark modal-submit" type="submit" id="brief-submit">Save my brief <span>↗</span></button>
+          <p class="form-note" id="form-note">Your brief stays on this device until you choose to send it.</p>
+          <button class="download-brief" type="button" id="download-brief">Download a copy instead</button>
+        </form>
+        <div class="form-success" id="form-success" role="status" hidden><span>✳</span><h3>Your brief is ready.</h3><p id="success-copy">Keep a copy and send it when you’re ready.</p><button class="button button-dark" type="button" id="success-download">Download your brief <span>↓</span></button></div>
+      </div>
+    </div>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
